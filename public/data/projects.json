@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-27T06:00:00Z",
+  "source": "aditya-kute.netlify.app + github.com/Adi-kute",
+  "profile": {
+    "name": "Aditya Kute",
+    "callsign": "AK-SEC-IOT",
+    "handle": "Adi-kute",
+    "role": "Cybersecurity & IoT",
+    "location": "Mumbai, India",
+    "status": "Open to opportunities",
+    "email": "aditya.a9432@gmail.com",
+    "portfolioUrl": "https://aditya-kute.netlify.app/",
+    "githubUrl": "https://github.com/Adi-kute",
+    "resumeUrl": "https://aditya-kute.netlify.app/Aditya_Kute_Resume.pdf",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/362401410?v=4",
+    "statement": "I build things that work when it matters.",
+    "statementSub": "Reliable systems are built through clear thinking, small verified steps, and decisions that still make sense at 2 AM.",
+    "bio": [
+      "I explore cybersecurity, connected devices, and practical AI. My work starts with curiosity and becomes a process of testing, understanding, and building things that hold up.",
+      "I'm an Electronics & Computer Science student at PVPPCOE with hands-on exposure to web application testing, Burp Suite, Kali Linux, and ESP32 development.",
+      "A system is only as trustworthy as the parts of it you have actually tried to break."
+    ],
+    "quickFacts": {
+      "LOCATION": "Mumbai, India",
+      "FOCUS": "Cybersecurity · IoT · Embedded Systems",
+      "BOARD": "ESP32 / Arduino",
+      "TOOLKIT": "Burp Suite · Kali Linux · Nmap · Wireshark",
+      "LEARNING": "Embedded C · RTOS · wireless protocols",
+      "COFFEE": "dark, like my terminal"
+    },
+    "stats": [
+      { "value": "2026", "label": "Security analyst internship" },
+      { "value": "85.41", "label": "Diploma score out of 100" },
+      { "value": "ESP32", "label": "Hands-on IoT development" },
+      { "value": "01", "label": "AI product collaboration" }
+    ],
+    "componentBoard": [
+      {
+        "label": "MCU · Firmware",
+        "items": ["ESP32", "Arduino", "PlatformIO", "Raspberry Pi"]
+      },
+      {
+        "label": "Security · Testing",
+        "items": ["Burp Suite", "Kali Linux", "Wireshark", "Nmap", "OWASP Top 10"]
+      },
+      {
+        "label": "Connectivity · Protocols",
+        "items": ["MQTT", "Wi-Fi", "I2C", "SPI", "UART", "HTTP/S"]
+      },
+      {
+        "label": "Languages",
+        "items": ["C", "C++", "Python", "MicroPython", "Bash", "TypeScript"]
+      },
+      {
+        "label": "Environment",
+        "items": ["Linux", "Git", "GitHub", "VS Code", "Firebase", "Next.js"]
+      }
+    ],
+    "currently": [
+      { "label": "LEARNING", "detail": "Embedded C · RTOS basics · RF & wireless protocols" },
+      { "label": "BUILDING", "detail": "ESP32 sensor nodes with a realtime cloud backend" },
+      { "label": "TESTING", "detail": "Web app security with Burp Suite & Kali Linux" },
+      { "label": "OPEN TO", "detail": "IoT · embedded · security-minded teams" }
+    ],
+    "principles": [
+      {
+        "index": "01",
+        "title": "Question the default.",
+        "body": "I start by understanding the system, questioning assumptions, and looking for the edge cases everyone else walks past."
+      },
+      {
+        "index": "02",
+        "title": "Test to understand.",
+        "body": "Security testing isn't only about finding flaws. It's a practical way to learn how requests, data, and trust really move."
+      },
+      {
+        "index": "03",
+        "title": "Document the learning.",
+        "body": "A result is more useful when it's reproducible, clearly reported, and easy for the next person to verify."
+      }
+    ],
+    "experience": [
+      {
+        "id": "exp-01",
+        "index": "01",
+        "period": "2026",
+        "location": "Mumbai",
+        "organization": "Secure Cyber Future",
+        "role": "Security Analyst Intern",
+        "type": "work",
+        "points": [
+          "Tested web applications through HTTP request analysis and SQL injection testing.",
+          "Used Burp Suite to intercept and analyse application traffic.",
+          "Assessed rate-limiting behaviour and assisted with vulnerability assessment.",
+          "Created phishing clone pages with Kali Linux for controlled security-awareness testing.",
+          "Documented findings and supported security reporting."
+        ],
+        "tags": ["Burp Suite", "Kali Linux", "SQL injection", "HTTP analysis", "Security reporting"]
+      },
+      {
+        "id": "exp-02",
+        "index": "02",
+        "period": "Currently pursuing",
+        "location": "Mumbai",
+        "organization": "PVPPCOE, Mumbai",
+        "role": "Electronics & Computer Science",
+        "type": "education",
+        "points": [
+          "Building a foundation across electronics, computer science, security, and connected systems.",
+          "Applying classroom learning to hands-on web security and IoT exploration."
+        ],
+        "tags": ["Electronics", "Computer Science", "Cybersecurity", "IoT"]
+      },
+      {
+        "id": "exp-03",
+        "index": "03",
+        "period": "2023 – 2026",
+        "location": "Mumbai",
+        "organization": "Vidyalankar Polytechnic, Mumbai",
+        "role": "Diploma in Information Technology",
+        "type": "education",
+        "points": [
+          "Completed the diploma with a score of 85.41 out of 100."
+        ],
+        "tags": ["Information Technology", "Problem solving", "Documentation"]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "AK-01",
+      "title": "Vedhh AI",
+      "subtitle": "Strategic counsel and Vedic insight",
+      "category": "AI",
+      "status": "Completed",
+      "featured": true,
+      "origin": "Collaboration with Sahil · v1.1",
+      "year": "2026",
+      "dateUpdated": "2026-11-28",
+      "summary": "A collaborative AI product that brings Chanakya-inspired strategic counsel, streamed conversations, educational guides, and deterministic Vedic chart calculations into one focused experience.",
+      "problem": "Ancient strategic and Vedic knowledge can be difficult to explore in a modern, structured, and interactive way.",
+      "approach": "Built with Sahil to combine AI-guided conversations, three counsel lenses, selectable model modes, and an astrology workspace with Lahiri sidereal calculations and AI interpretation.",
+      "outcome": "An open-source product with streaming chat, saved sessions, Kundali calculations, yogas, dashas, transits, and learning guides.",
+      "tags": ["Next.js", "TypeScript", "Firebase", "NVIDIA NIM", "Astronomy Engine"],
+      "hardware": ["Cloud", "Streaming API"],
+      "githubUrl": "https://github.com/sahil9033/chanakya-1.1",
+      "metrics": [
+        { "label": "Version", "value": "v1.1" },
+        { "label": "Mode", "value": "Collab" }
+      ]
+    },
+    {
+      "id": "AK-02",
+      "title": "Web App Security Testing",
+      "subtitle": "Manual request analysis & vulnerability reporting",
+      "category": "Cybersecurity",
+      "status": "Completed",
+      "featured": true,
+      "origin": "Secure Cyber Future · 2026",
+      "year": "2026",
+      "dateUpdated": "2026-11-15",
+      "summary": "Practical security testing across HTTP requests, SQL injection surfaces, and rate-limiting behaviour, with findings documented for remediation.",
+      "problem": "Web applications need to be examined for weaknesses before they can be abused.",
+      "approach": "Used Burp Suite to intercept and analyse traffic, tested SQL injection vectors, and assessed rate-limiting controls during a security internship.",
+      "outcome": "Identified and reported vulnerabilities while building a repeatable approach to manual testing.",
+      "tags": ["Burp Suite", "HTTP analysis", "SQL injection", "Rate limiting", "Reporting"],
+      "hardware": ["Kali Linux", "Burp Proxy"],
+      "metrics": [
+        { "label": "Surface", "value": "Web App" },
+        { "label": "Tool", "value": "Burp Suite" }
+      ]
+    },
+    {
+      "id": "AK-03",
+      "title": "Security Awareness Testing",
+      "subtitle": "Authorised phishing-awareness exercises",
+      "category": "Cybersecurity",
+      "status": "Completed",
+      "featured": false,
+      "origin": "Secure Cyber Future · 2026",
+      "year": "2026",
+      "dateUpdated": "2026-10-20",
+      "summary": "Authorised phishing-awareness exercises designed to study how people recognise suspicious messages and how awareness can be improved.",
+      "problem": "Security awareness improves when people understand the signals in a realistic phishing attempt.",
+      "approach": "Created phishing clone pages with Kali Linux for controlled security-awareness testing and assisted with vulnerability assessment and reporting.",
+      "outcome": "Hands-on exposure to the preparation, boundaries, and documentation behind awareness testing.",
+      "tags": ["Kali Linux", "Phishing awareness", "Vulnerability assessment", "Documentation"],
+      "hardware": ["Kali Linux"],
+      "metrics": [
+        { "label": "Scope", "value": "Authorised" },
+        { "label": "Focus", "value": "Awareness" }
+      ]
+    },
+    {
+      "id": "AK-04",
+      "title": "ESP32 & Connected Devices",
+      "subtitle": "Hardware-software exploration & debugging",
+      "category": "IoT",
+      "status": "Active",
+      "featured": true,
+      "origin": "Independent R&D · Mumbai",
+      "year": "2026",
+      "dateUpdated": "2026-11-28",
+      "summary": "Practical exploration of connected devices with ESP32, bringing together hardware behaviour, software logic, and systematic troubleshooting.",
+      "problem": "Connected-device projects require hardware and software to work reliably together.",
+      "approach": "Experimented with ESP32 development, traced issues across the device and its software, and documented the process of making the system work.",
+      "outcome": "A stronger foundation in IoT development and practical debugging.",
+      "tags": ["ESP32", "IoT", "Embedded systems", "Troubleshooting"],
+      "hardware": ["ESP32", "Arduino", "I2C / SPI / UART"],
+      "metrics": [
+        { "label": "MCU", "value": "ESP32" },
+        { "label": "Domain", "value": "IoT Lab" }
+      ]
+    },
+    {
+      "id": "AK-05",
+      "title": "ESP32 Sensor Node & Cloud Dashboard",
+      "subtitle": "Blueprint from GitHub README (AK-02)",
+      "category": "IoT",
+      "status": "In Progress",
+      "featured": false,
+      "origin": "GitHub Roadmap · Adi-kute",
+      "year": "2026",
+      "dateUpdated": "2026-11-28",
+      "summary": "An ESP32 device that senses the environment and ships live telemetry payloads over MQTT to a realtime cloud dashboard.",
+      "problem": "Field sensor readings are hard to monitor and diagnose without low-latency wireless telemetry.",
+      "approach": "Wire an ESP32 sensor node using Wi-Fi and MQTT protocols to stream structured data packets to a live cloud endpoint with clean diagnostics.",
+      "outcome": "Active build in progress — tracked directly inside this hub and ready for repo linkage once pushed.",
+      "tags": ["ESP32", "MQTT", "Cloud", "Wi-Fi", "Embedded C"],
+      "hardware": ["ESP32", "MQTT Broker", "Sensors"],
+      "githubUrl": "https://github.com/Adi-kute/Adi-kute",
+      "metrics": [
+        { "label": "Protocol", "value": "MQTT" },
+        { "label": "State", "value": "Building" }
+      ]
+    }
+  ]
+}

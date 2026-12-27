@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#000000" />
+  <rect x="4" y="4" width="120" height="120" rx="24" stroke="#10B981" stroke-opacity="0.35" stroke-width="2" />
+  <path d="M22 32H34M22 32V44M106 32H94M106 32V44M22 96H34M22 96V84M106 96H94M106 96V84" stroke="#34D399" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round" />
+  <circle cx="64" cy="64" r="36" fill="#10B981" fill-opacity="0.08" stroke="#10B981" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="4 4" />
+  <text x="64" y="76" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="38" letter-spacing="-2">AK</text>
+  <circle cx="96" cy="32" r="5" fill="#47D193" />
+</svg>
