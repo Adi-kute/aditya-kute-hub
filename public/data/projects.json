@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "lastUpdated": "2026-12-27T08:14:23.416Z",
+  "lastUpdated": "2026-12-27T08:36:01.527Z",
   "source": "aditya-kute.netlify.app + github.com/Adi-kute",
   "profile": {
     "name": "Aditya Kute",
@@ -199,6 +199,37 @@
     ]
   },
   "projects": [
+    {
+      "id": "AK-05",
+      "title": "Esp32 2.4ghz Bluetooth Jammer",
+      "category": "IoT",
+      "status": "Active",
+      "featured": false,
+      "origin": "GitHub · Adi-kute/esp32-2.4ghz-bluetooth-jammer",
+      "year": "2026",
+      "dateUpdated": "2026-12-27",
+      "summary": "Portable ESP32 + dual NRF24L01+ 2.4 GHz Bluetooth / RF prototype built on zero PCB for authorised cybersecurity & hardware lab research.",
+      "problem": "Needed a way to test how easily nearby Bluetooth/2.4GHz signals can be disrupted for cybersecurity research purposes.",
+      "approach": "Built a portable ESP32 + dual NRF24L01+ RF device on zero PCB to interfere with nearby Bluetooth/2.4GHz signals.",
+      "outcome": "Working RF signal-jamming prototype — legal for authorised lab/cybersecurity research only; operating it on public spectrum is illegal in India under the Indian Wireless Telegraphy Act, 1933, and under similar RF/telecom regulations in most other countries.",
+      "tags": [
+        "IOT+CYBERSECURITY EMBENNED"
+      ],
+      "hardware": [
+        "ESP32 NRF MODULES"
+      ],
+      "githubUrl": "https://github.com/Adi-kute/esp32-2.4ghz-bluetooth-jammer",
+      "metrics": [
+        {
+          "label": "Domain",
+          "value": "IoT"
+        },
+        {
+          "label": "Year",
+          "value": "2026"
+        }
+      ]
+    },
     {
       "id": "AK-01",
       "title": "Vedhh AI",
