@@ -258,6 +258,7 @@
         "Power Toggle Switch",
         "Zero PCB"
       ],
+      "githubUrl": "https://github.com/Adi-kute/esp32-2.4ghz-bluetooth-jammer",
       "metrics": [
         { "label": "Radios", "value": "2× NRF24" },
         { "label": "Band", "value": "2.4 GHz" },
