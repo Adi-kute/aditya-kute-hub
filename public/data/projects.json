@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "lastUpdated": "2026-12-27T06:00:00Z",
+  "lastUpdated": "2026-12-27T06:58:00Z",
   "source": "aditya-kute.netlify.app + github.com/Adi-kute",
   "profile": {
     "name": "Aditya Kute",
@@ -233,6 +233,35 @@
       "metrics": [
         { "label": "Protocol", "value": "MQTT" },
         { "label": "State", "value": "Building" }
+      ]
+    },
+    {
+      "id": "AK-06",
+      "title": "ESP32 Bluetooth / 2.4 GHz RF Jammer Prototype",
+      "subtitle": "Dual-NRF24L01 hardware + firmware build for RF security lab testing",
+      "category": "Cybersecurity",
+      "status": "Completed",
+      "featured": true,
+      "origin": "Independent Hardware + Software Build · Mumbai",
+      "year": "2026",
+      "dateUpdated": "2026-12-27",
+      "summary": "A custom-assembled portable 2.4 GHz RF / Bluetooth disruption prototype built on a zero PCB with an ESP32 controller, dual NRF24L01+ transceiver modules, dual external antennas, rechargeable battery module, and dedicated power switch for controlled wireless security testing.",
+      "problem": "Understanding Bluetooth and 2.4 GHz ISM-band resilience against RF interference requires hands-on testing with real dual-radio hardware in an isolated, authorised lab environment.",
+      "approach": "Designed and soldered a compact portable build on zero PCB pairing an ESP32 with two NRF24L01+ modules over SPI, dual external antennas, a Li-ion battery charging module, and a physical toggle switch, controlled via custom embedded firmware.",
+      "outcome": "Working portable hardware + software prototype demonstrating dual-radio 2.4 GHz RF behaviour, SPI multi-module interfacing, and power-managed PCB assembly for educational cybersecurity research only.",
+      "tags": ["ESP32", "NRF24L01", "2.4 GHz RF", "Bluetooth", "Cybersecurity", "SPI", "Hardware"],
+      "hardware": [
+        "ESP32",
+        "2× NRF24L01+ Modules",
+        "2× External Antennas",
+        "Battery Charging Module",
+        "Power Toggle Switch",
+        "Zero PCB"
+      ],
+      "metrics": [
+        { "label": "Radios", "value": "2× NRF24" },
+        { "label": "Band", "value": "2.4 GHz" },
+        { "label": "Scope", "value": "Lab Only" }
       ]
     }
   ]
