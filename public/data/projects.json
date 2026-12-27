@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "lastUpdated": "2026-12-27T06:58:00Z",
+  "lastUpdated": "2026-12-27T08:14:23.416Z",
   "source": "aditya-kute.netlify.app + github.com/Adi-kute",
   "profile": {
     "name": "Aditya Kute",
@@ -30,38 +30,94 @@
       "COFFEE": "dark, like my terminal"
     },
     "stats": [
-      { "value": "2026", "label": "Security analyst internship" },
-      { "value": "85.41", "label": "Diploma score out of 100" },
-      { "value": "ESP32", "label": "Hands-on IoT development" },
-      { "value": "01", "label": "AI product collaboration" }
+      {
+        "value": "2026",
+        "label": "Security analyst internship"
+      },
+      {
+        "value": "85.41",
+        "label": "Diploma score out of 100"
+      },
+      {
+        "value": "ESP32",
+        "label": "Hands-on IoT development"
+      },
+      {
+        "value": "01",
+        "label": "AI product collaboration"
+      }
     ],
     "componentBoard": [
       {
         "label": "MCU · Firmware",
-        "items": ["ESP32", "Arduino", "PlatformIO", "Raspberry Pi"]
+        "items": [
+          "ESP32",
+          "Arduino",
+          "PlatformIO",
+          "Raspberry Pi"
+        ]
       },
       {
         "label": "Security · Testing",
-        "items": ["Burp Suite", "Kali Linux", "Wireshark", "Nmap", "OWASP Top 10"]
+        "items": [
+          "Burp Suite",
+          "Kali Linux",
+          "Wireshark",
+          "Nmap",
+          "OWASP Top 10"
+        ]
       },
       {
         "label": "Connectivity · Protocols",
-        "items": ["MQTT", "Wi-Fi", "I2C", "SPI", "UART", "HTTP/S"]
+        "items": [
+          "MQTT",
+          "Wi-Fi",
+          "I2C",
+          "SPI",
+          "UART",
+          "HTTP/S"
+        ]
       },
       {
         "label": "Languages",
-        "items": ["C", "C++", "Python", "MicroPython", "Bash", "TypeScript"]
+        "items": [
+          "C",
+          "C++",
+          "Python",
+          "MicroPython",
+          "Bash",
+          "TypeScript"
+        ]
       },
       {
         "label": "Environment",
-        "items": ["Linux", "Git", "GitHub", "VS Code", "Firebase", "Next.js"]
+        "items": [
+          "Linux",
+          "Git",
+          "GitHub",
+          "VS Code",
+          "Firebase",
+          "Next.js"
+        ]
       }
     ],
     "currently": [
-      { "label": "LEARNING", "detail": "Embedded C · RTOS basics · RF & wireless protocols" },
-      { "label": "BUILDING", "detail": "ESP32 sensor nodes with a realtime cloud backend" },
-      { "label": "TESTING", "detail": "Web app security with Burp Suite & Kali Linux" },
-      { "label": "OPEN TO", "detail": "IoT · embedded · security-minded teams" }
+      {
+        "label": "LEARNING",
+        "detail": "Embedded C · RTOS basics · RF & wireless protocols"
+      },
+      {
+        "label": "BUILDING",
+        "detail": "ESP32 sensor nodes with a realtime cloud backend"
+      },
+      {
+        "label": "TESTING",
+        "detail": "Web app security with Burp Suite & Kali Linux"
+      },
+      {
+        "label": "OPEN TO",
+        "detail": "IoT · embedded · security-minded teams"
+      }
     ],
     "principles": [
       {
@@ -96,7 +152,13 @@
           "Created phishing clone pages with Kali Linux for controlled security-awareness testing.",
           "Documented findings and supported security reporting."
         ],
-        "tags": ["Burp Suite", "Kali Linux", "SQL injection", "HTTP analysis", "Security reporting"]
+        "tags": [
+          "Burp Suite",
+          "Kali Linux",
+          "SQL injection",
+          "HTTP analysis",
+          "Security reporting"
+        ]
       },
       {
         "id": "exp-02",
@@ -110,7 +172,12 @@
           "Building a foundation across electronics, computer science, security, and connected systems.",
           "Applying classroom learning to hands-on web security and IoT exploration."
         ],
-        "tags": ["Electronics", "Computer Science", "Cybersecurity", "IoT"]
+        "tags": [
+          "Electronics",
+          "Computer Science",
+          "Cybersecurity",
+          "IoT"
+        ]
       },
       {
         "id": "exp-03",
@@ -123,7 +190,11 @@
         "points": [
           "Completed the diploma with a score of 85.41 out of 100."
         ],
-        "tags": ["Information Technology", "Problem solving", "Documentation"]
+        "tags": [
+          "Information Technology",
+          "Problem solving",
+          "Documentation"
+        ]
       }
     ]
   },
@@ -142,12 +213,27 @@
       "problem": "Ancient strategic and Vedic knowledge can be difficult to explore in a modern, structured, and interactive way.",
       "approach": "Built with Sahil to combine AI-guided conversations, three counsel lenses, selectable model modes, and an astrology workspace with Lahiri sidereal calculations and AI interpretation.",
       "outcome": "An open-source product with streaming chat, saved sessions, Kundali calculations, yogas, dashas, transits, and learning guides.",
-      "tags": ["Next.js", "TypeScript", "Firebase", "NVIDIA NIM", "Astronomy Engine"],
-      "hardware": ["Cloud", "Streaming API"],
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Firebase",
+        "NVIDIA NIM",
+        "Astronomy Engine"
+      ],
+      "hardware": [
+        "Cloud",
+        "Streaming API"
+      ],
       "githubUrl": "https://github.com/sahil9033/chanakya-1.1",
       "metrics": [
-        { "label": "Version", "value": "v1.1" },
-        { "label": "Mode", "value": "Collab" }
+        {
+          "label": "Version",
+          "value": "v1.1"
+        },
+        {
+          "label": "Mode",
+          "value": "Collab"
+        }
       ]
     },
     {
@@ -164,11 +250,26 @@
       "problem": "Web applications need to be examined for weaknesses before they can be abused.",
       "approach": "Used Burp Suite to intercept and analyse traffic, tested SQL injection vectors, and assessed rate-limiting controls during a security internship.",
       "outcome": "Identified and reported vulnerabilities while building a repeatable approach to manual testing.",
-      "tags": ["Burp Suite", "HTTP analysis", "SQL injection", "Rate limiting", "Reporting"],
-      "hardware": ["Kali Linux", "Burp Proxy"],
+      "tags": [
+        "Burp Suite",
+        "HTTP analysis",
+        "SQL injection",
+        "Rate limiting",
+        "Reporting"
+      ],
+      "hardware": [
+        "Kali Linux",
+        "Burp Proxy"
+      ],
       "metrics": [
-        { "label": "Surface", "value": "Web App" },
-        { "label": "Tool", "value": "Burp Suite" }
+        {
+          "label": "Surface",
+          "value": "Web App"
+        },
+        {
+          "label": "Tool",
+          "value": "Burp Suite"
+        }
       ]
     },
     {
@@ -185,11 +286,24 @@
       "problem": "Security awareness improves when people understand the signals in a realistic phishing attempt.",
       "approach": "Created phishing clone pages with Kali Linux for controlled security-awareness testing and assisted with vulnerability assessment and reporting.",
       "outcome": "Hands-on exposure to the preparation, boundaries, and documentation behind awareness testing.",
-      "tags": ["Kali Linux", "Phishing awareness", "Vulnerability assessment", "Documentation"],
-      "hardware": ["Kali Linux"],
+      "tags": [
+        "Kali Linux",
+        "Phishing awareness",
+        "Vulnerability assessment",
+        "Documentation"
+      ],
+      "hardware": [
+        "Kali Linux"
+      ],
       "metrics": [
-        { "label": "Scope", "value": "Authorised" },
-        { "label": "Focus", "value": "Awareness" }
+        {
+          "label": "Scope",
+          "value": "Authorised"
+        },
+        {
+          "label": "Focus",
+          "value": "Awareness"
+        }
       ]
     },
     {
@@ -206,63 +320,26 @@
       "problem": "Connected-device projects require hardware and software to work reliably together.",
       "approach": "Experimented with ESP32 development, traced issues across the device and its software, and documented the process of making the system work.",
       "outcome": "A stronger foundation in IoT development and practical debugging.",
-      "tags": ["ESP32", "IoT", "Embedded systems", "Troubleshooting"],
-      "hardware": ["ESP32", "Arduino", "I2C / SPI / UART"],
-      "metrics": [
-        { "label": "MCU", "value": "ESP32" },
-        { "label": "Domain", "value": "IoT Lab" }
-      ]
-    },
-    {
-      "id": "AK-05",
-      "title": "ESP32 Sensor Node & Cloud Dashboard",
-      "subtitle": "Blueprint from GitHub README (AK-02)",
-      "category": "IoT",
-      "status": "In Progress",
-      "featured": false,
-      "origin": "GitHub Roadmap · Adi-kute",
-      "year": "2026",
-      "dateUpdated": "2026-11-28",
-      "summary": "An ESP32 device that senses the environment and ships live telemetry payloads over MQTT to a realtime cloud dashboard.",
-      "problem": "Field sensor readings are hard to monitor and diagnose without low-latency wireless telemetry.",
-      "approach": "Wire an ESP32 sensor node using Wi-Fi and MQTT protocols to stream structured data packets to a live cloud endpoint with clean diagnostics.",
-      "outcome": "Active build in progress — tracked directly inside this hub and ready for repo linkage once pushed.",
-      "tags": ["ESP32", "MQTT", "Cloud", "Wi-Fi", "Embedded C"],
-      "hardware": ["ESP32", "MQTT Broker", "Sensors"],
-      "githubUrl": "https://github.com/Adi-kute/Adi-kute",
-      "metrics": [
-        { "label": "Protocol", "value": "MQTT" },
-        { "label": "State", "value": "Building" }
-      ]
-    },
-    {
-      "id": "AK-06",
-      "title": "ESP32 Bluetooth / 2.4 GHz RF Jammer Prototype",
-      "subtitle": "Dual-NRF24L01 hardware + firmware build for RF security lab testing",
-      "category": "Cybersecurity",
-      "status": "Completed",
-      "featured": true,
-      "origin": "Independent Hardware + Software Build · Mumbai",
-      "year": "2026",
-      "dateUpdated": "2026-12-27",
-      "summary": "A custom-assembled portable 2.4 GHz RF / Bluetooth disruption prototype built on a zero PCB with an ESP32 controller, dual NRF24L01+ transceiver modules, dual external antennas, rechargeable battery module, and dedicated power switch for controlled wireless security testing.",
-      "problem": "Understanding Bluetooth and 2.4 GHz ISM-band resilience against RF interference requires hands-on testing with real dual-radio hardware in an isolated, authorised lab environment.",
-      "approach": "Designed and soldered a compact portable build on zero PCB pairing an ESP32 with two NRF24L01+ modules over SPI, dual external antennas, a Li-ion battery charging module, and a physical toggle switch, controlled via custom embedded firmware.",
-      "outcome": "Working portable hardware + software prototype demonstrating dual-radio 2.4 GHz RF behaviour, SPI multi-module interfacing, and power-managed PCB assembly for educational cybersecurity research only.",
-      "tags": ["ESP32", "NRF24L01", "2.4 GHz RF", "Bluetooth", "Cybersecurity", "SPI", "Hardware"],
+      "tags": [
+        "ESP32",
+        "IoT",
+        "Embedded systems",
+        "Troubleshooting"
+      ],
       "hardware": [
         "ESP32",
-        "2× NRF24L01+ Modules",
-        "2× External Antennas",
-        "Battery Charging Module",
-        "Power Toggle Switch",
-        "Zero PCB"
+        "Arduino",
+        "I2C / SPI / UART"
       ],
-      "githubUrl": "https://github.com/Adi-kute/esp32-2.4ghz-bluetooth-jammer",
       "metrics": [
-        { "label": "Radios", "value": "2× NRF24" },
-        { "label": "Band", "value": "2.4 GHz" },
-        { "label": "Scope", "value": "Lab Only" }
+        {
+          "label": "MCU",
+          "value": "ESP32"
+        },
+        {
+          "label": "Domain",
+          "value": "IoT Lab"
+        }
       ]
     }
   ]
