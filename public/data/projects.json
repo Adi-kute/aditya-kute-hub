@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "lastUpdated": "2026-12-27T08:36:01.527Z",
+  "lastUpdated": "2026-12-27T08:37:47.757Z",
   "source": "aditya-kute.netlify.app + github.com/Adi-kute",
   "profile": {
     "name": "Aditya Kute",
@@ -213,7 +213,7 @@
       "approach": "Built a portable ESP32 + dual NRF24L01+ RF device on zero PCB to interfere with nearby Bluetooth/2.4GHz signals.",
       "outcome": "Working RF signal-jamming prototype — legal for authorised lab/cybersecurity research only; operating it on public spectrum is illegal in India under the Indian Wireless Telegraphy Act, 1933, and under similar RF/telecom regulations in most other countries.",
       "tags": [
-        "IOT+CYBERSECURITY EMBENNED"
+        "IOT+CYBERSECURITY EMBEDDED SYSTEMS"
       ],
       "hardware": [
         "ESP32 NRF MODULES"
